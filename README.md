@@ -1,14 +1,4 @@
-# Hospital Patient Triage & Bed Allocator
-
-**CL2006 – Operating Systems Lab | Spring 2026**  
-**FAST-NUCES, Chiniot-Faisalabad Campus**  
-**Group 05 | M.Sumair (24F-0768) | Rao Tabeed (24F-0503)**  
-**Section 4E**  
-**Members: M. Sumair (24F-0768), Rao Tabeed (24F-0503)**
-
----
-
-## Project Overview
+ Overview
 
 A fully functional system-level C simulation of hospital emergency-room operations,
 demonstrating:
