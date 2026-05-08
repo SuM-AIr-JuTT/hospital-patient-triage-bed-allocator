@@ -1,0 +1,86 @@
+=== PRIORITY SCHEDULING LOG ===
+Admission Order (by priority):
+  (patients listed below as they are admitted)
+
+PID   Name            Arrive   Start    End      Wait     BedType   
+-----------------------------------------------------------
+1     Alice           34       0        10       0        ICU       
+2     Bob             34       1        11       0        ICU       
+3     Carol           34       2        6        0        GENERAL   
+4     Dave            35       3        13       0        ICU       
+5     Eve             35       4        14       0        ICU       
+6     Frank           35       5        9        0        GENERAL   
+7     Grace           36       6        10       0        GENERAL   
+8     Hank            36       7        17       0        ICU       
+11    Karen           37       8        18       0        ICU       
+10    Jack            37       9        19       0        ICU       
+17    Quinn           39       10       20       0        ICU       
+16    Paul            38       11       17       0        ISOLATION 
+9     Iris            36       12       16       0        GENERAL   
+12    Leo             37       13       17       0        GENERAL   
+14    Ned             38       14       18       0        GENERAL   
+20    Tina            40       15       19       0        GENERAL   
+13    Mia             38       16       20       0        GENERAL   
+15    Olivia          38       17       21       0        GENERAL   
+18    Rose            39       18       22       0        GENERAL   
+19    Sam             39       19       23       0        GENERAL   
+
+=== FCFS SIMULATION ===
+Gantt Chart:
+| P1  | P2  | P3  | P4  | P5  | P6  | P7  | P8  | P9  | P10 | P11 | P12 | P13 | P14 | P15 | P16 | P17 | P18 | P19 | P20 | 
+
+Patient  Name            Arrival  Burst    Start    Finish   Waiting  Turnaround
+----------------------------------------------------------------------
+P1       Alice           34       10       34       44       0        10
+P2       Bob             34       10       44       54       10       20
+P3       Carol           34       4        54       58       20       24
+P4       Dave            35       10       58       68       23       33
+P5       Eve             35       10       68       78       33       43
+P6       Frank           35       4        78       82       43       47
+P7       Grace           36       4        82       86       46       50
+P8       Hank            36       10       86       96       50       60
+P9       Iris            36       4        96       100      60       64
+P10      Jack            37       10       100      110      63       73
+P11      Karen           37       10       110      120      73       83
+P12      Leo             37       4        120      124      83       87
+P13      Mia             38       4        124      128      86       90
+P14      Ned             38       4        128      132      90       94
+P15      Olivia          38       4        132      136      94       98
+P16      Paul            38       6        136      142      98       104
+P17      Quinn           39       10       142      152      103      113
+P18      Rose            39       4        152      156      113      117
+P19      Sam             39       4        156      160      117      121
+P20      Tina            40       4        160      164      120      124
+
+Average Waiting Time:     66.25 sec
+Average Turnaround Time:  72.75 sec
+
+=== SJF SIMULATION ===
+Gantt Chart:
+| P3  | P6  | P7  | P9  | P12 | P13 | P14 | P15 | P18 | P19 | P20 | P16 | P1  | P2  | P4  | P5  | P8  | P10 | P11 | P17 | 
+
+Patient  Name            Arrival  Burst    Start    Finish   Waiting  Turnaround
+----------------------------------------------------------------------
+P3       Carol           34       4        34       38       0        4
+P6       Frank           35       4        38       42       3        7
+P7       Grace           36       4        42       46       6        10
+P9       Iris            36       4        46       50       10       14
+P12      Leo             37       4        50       54       13       17
+P13      Mia             38       4        54       58       16       20
+P14      Ned             38       4        58       62       20       24
+P15      Olivia          38       4        62       66       24       28
+P18      Rose            39       4        66       70       27       31
+P19      Sam             39       4        70       74       31       35
+P20      Tina            40       4        74       78       34       38
+P16      Paul            38       6        78       84       40       46
+P1       Alice           34       10       84       94       50       60
+P2       Bob             34       10       94       104      60       70
+P4       Dave            35       10       104      114      69       79
+P5       Eve             35       10       114      124      79       89
+P8       Hank            36       10       124      134      88       98
+P10      Jack            37       10       134      144      97       107
+P11      Karen           37       10       144      154      107      117
+P17      Quinn           39       10       154      164      115      125
+
+Average Waiting Time:     44.45 sec
+Average Turnaround Time:  50.95 sec

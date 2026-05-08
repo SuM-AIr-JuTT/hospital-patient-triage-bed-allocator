@@ -1,0 +1,62 @@
+Event                  TotalFree  Largest    Frag%      Time      
+--------------------------------------------------------------
+ALLOCATE               29         29         0.00       16:00:40  
+[PAGING] P1 pages=2 internal_frag=1
+ALLOCATE               26         26         0.00       16:00:40  
+[PAGING] P2 pages=2 internal_frag=1
+ALLOCATE               25         25         0.00       16:00:40  
+[PAGING] P3 pages=1 internal_frag=1
+ALLOCATE               22         22         0.00       16:00:41  
+[PAGING] P4 pages=2 internal_frag=1
+ALLOCATE               19         19         0.00       16:00:41  
+[PAGING] P5 pages=2 internal_frag=1
+ALLOCATE               18         18         0.00       16:00:41  
+[PAGING] P6 pages=1 internal_frag=1
+ALLOCATE               17         17         0.00       16:00:42  
+[PAGING] P7 pages=1 internal_frag=1
+FREE                   18         17         5.56       16:00:45  
+FREE                   19         19         0.00       16:00:46  
+FREE                   20         19         5.00       16:00:49  
+FREE                   23         22         4.35       16:00:49  
+ALLOCATE               20         19         5.00       16:00:49  
+[PAGING] P8 pages=2 internal_frag=1
+FREE                   23         19         17.39      16:00:50  
+ALLOCATE               20         16         20.00      16:00:50  
+[PAGING] P11 pages=2 internal_frag=1
+FREE                   23         16         30.43      16:00:52  
+ALLOCATE               20         13         35.00      16:00:52  
+[PAGING] P10 pages=2 internal_frag=1
+FREE                   23         13         43.48      16:00:54  
+ALLOCATE               20         10         50.00      16:00:54  
+[PAGING] P17 pages=2 internal_frag=1
+ALLOCATE               18         10         44.44      16:00:54  
+[PAGING] P16 pages=1 internal_frag=0
+ALLOCATE               17         9          47.06      16:00:54  
+[PAGING] P9 pages=1 internal_frag=1
+ALLOCATE               16         8          50.00      16:00:54  
+[PAGING] P12 pages=1 internal_frag=1
+ALLOCATE               15         8          46.67      16:00:54  
+[PAGING] P14 pages=1 internal_frag=1
+ALLOCATE               14         7          50.00      16:00:54  
+[PAGING] P20 pages=1 internal_frag=1
+ALLOCATE               13         7          46.15      16:00:54  
+[PAGING] P13 pages=1 internal_frag=1
+ALLOCATE               12         6          50.00      16:00:54  
+[PAGING] P15 pages=1 internal_frag=1
+ALLOCATE               11         6          45.45      16:00:54  
+[PAGING] P18 pages=1 internal_frag=1
+ALLOCATE               10         5          50.00      16:00:54  
+[PAGING] P19 pages=1 internal_frag=1
+FREE                   11         5          54.55      16:00:57  
+FREE                   12         5          58.33      16:00:57  
+FREE                   13         5          61.54      16:00:58  
+FREE                   14         5          64.29      16:00:58  
+FREE                   15         5          66.67      16:00:58  
+FREE                   18         8          55.56      16:00:58  
+FREE                   19         8          57.89      16:00:59  
+FREE                   20         10         50.00      16:01:00  
+FREE                   22         10         54.55      16:01:00  
+FREE                   25         11         56.00      16:01:01  
+FREE                   26         16         38.46      16:01:02  
+FREE                   29         19         34.48      16:01:06  
+FREE                   32         32         0.00       16:01:09  
