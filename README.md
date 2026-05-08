@@ -20,10 +20,8 @@ demonstrating:
 - **Memory Management** – Best-Fit / First-Fit / Worst-Fit, coalescing, external fragmentation, paging
 
 ---
-## Project Repository
 
-GitHub Link: https://github.com/RaoTabeed/hospital-patient-triage-bed-allocator
-## Blog Availbe at this Repository with name Blog.md
+=
 ## Directory Structure
 
 ```
